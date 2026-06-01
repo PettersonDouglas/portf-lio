@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petterson Douglas | Portfólio</title>
+
+    <!-- Meta Tags SEO -->
+    <meta name="description"
+        content="Portfólio profissional de Petterson Douglas Ataíde Silva, Tecnólogo em ADS no IFPE Campus Garanhuns. Desenvolvedor de Software focado em Java, Flutter/Dart, PHP e Banco de Dados.">
+    <meta name="keywords"
+        content="Petterson Douglas, Petterson Douglas Ataíde Silva, IFPE Garanhuns, ADS, Desenvolvedor Java, Flutter, Projeto Arretadas, Lattes, Portfólio">
+    <meta name="author" content="Petterson Douglas Ataíde Silva">
+
+    <!-- OpenGraph Meta Tags -->
+    <meta property="og:title" content="Petterson Douglas | Portfólio Profissional">
+    <meta property="og:description"
+        content="Conheça o trabalho de Petterson Douglas: desenvolvimento de software para impacto social, projetos acadêmicos e tecnologias.">
+    <meta property="og:image" content="https://avatars.githubusercontent.com/u/61924408?v=4">
+    <meta property="og:url" content="https://github.com/PettersonDouglas">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Estrela de Fundo Animada / Efeitos Luminosos -->
+    <div class="blob-glow blob-1"></div>
+    <div class="blob-glow blob-2"></div>
+
+    <!-- Elementos Retro Flutuantes no Background -->
+    <div class="retro-bg-element invader-1"></div>
+    <div class="retro-bg-element ghost-1"></div>
+    <div class="retro-bg-element heart-1"></div>
+    <div class="retro-bg-element gamepad-1"></div>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-accent">&lt;</span>Petterson<span class="logo-accent">.D /&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Início</a>
+                <a href="#about" class="nav-link">Sobre</a>
+                <a href="#arretadas" class="nav-link">Pesquisa & Extensão</a>
+                <a href="#skills" class="nav-link">Habilidades</a>
+                <a href="#projects" class="nav-link">Projetos</a>
+                <a href="#timeline" class="nav-link">Trajetória</a>
+                <a href="#contact" class="nav-link btn-contact-nav">Contato</a>
+            </nav>
+
+            <button class="hamburger-menu" id="hamburger" aria-label="Abrir Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-pulse"></span>
+                        Disponível para novos desafios e pesquisa
+                    </div>
+                    <h1 class="hero-title">
+                        Olá, eu sou <br>
+                        <span class="gradient-text">Petterson Douglas</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        Eu sou <span class="typing-text" id="typed-text"></span>
+                    </h2>
+                    <p class="hero-description">
+                        Graduando em Análise e Desenvolvimento de Sistemas pelo <strong>IFPE Campus Garanhuns</strong>.
+                        Game Designer e Desenvolvedor de Jogos focado na criação de experiências imersivas, mecânicas
+                        envolventes e projetos interativos.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary">Ver Projetos <i
+                                class="fa-solid fa-arrow-down"></i></a>
+                        <a href="#contact" class="btn btn-secondary">Entrar em Contato</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/PettersonDouglas" target="_blank" rel="noopener noreferrer"
+                            title="GitHub" class="social-icon-btn"><i class="fa-brands fa-github"></i></a>
+                        <a href="http://lattes.cnpq.br/7525967971978888" target="_blank" rel="noopener noreferrer"
+                            title="Lattes" class="social-icon-btn"><i class="fa-solid fa-graduation-cap"></i></a>
+                        <a href="https://twitter.com/PettersonD" target="_blank" rel="noopener noreferrer"
+                            title="Twitter/X" class="social-icon-btn"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://twitch.tv/PeppeCard" target="_blank" rel="noopener noreferrer" title="Twitch"
+                            class="social-icon-btn"><i class="fa-brands fa-twitch"></i></a>
+                        <a href="#" class="social-icon-btn disabled-btn" title="LinkedIn (Não configurado)"
+                            id="linkedin-placeholder"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="profile-card-glow"></div>
+                    <div class="profile-image-container">
+                        <img src="https://avatars.githubusercontent.com/u/61924408?v=4" alt="Petterson Douglas"
+                            class="profile-img">
+                    </div>
+                    <div class="floating-badge badge-1">
+                        <div class="floating-badge-icon"><i class="fa-solid fa-ghost"></i></div>
+                        <div>
+                            <h4>Godot Engine</h4>
+                            <p>Game Dev</p>
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <div class="floating-badge-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <div>
+                            <h4>Flutter</h4>
+                            <p>Mobile Apps</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="about-section scroll-reveal" id="about">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle">Quem sou eu</span>
+                    <h2 class="section-title">Sobre Mim</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-info">
+                        <h3>Desenvolvedor, Acadêmico e Entusiasta de Tecnologia</h3>
+                        <p>
+                            Minha jornada acadêmica começou no <strong>Instituto Federal de Pernambuco (IFPE) - Campus
+                                Garanhuns</strong>, no curso de Tecnologia em Análise e Desenvolvimento de Sistemas.
+                            Desde o início, percebi que a programação vai muito além de escrever códigos; trata-se de
+                            arquitetar ferramentas capazes de mudar e facilitar a vida das pessoas.
+                        </p>
+                        <p>
+                            Possuo sólida vivência no gerenciamento e liderança de projetos e equipes de tecnologia,
+                            aliando processos ágeis à exploração de técnicas modernas de aceleração de software via
+                            <strong>vibe coding</strong> e o uso inteligente de <strong>Inteligência Artificial</strong>
+                            para otimização de fluxos de trabalho. Adicionalmente, mantenho meu foco prático no
+                            desenvolvimento de aplicações móveis multiplataforma robustas com <strong>Flutter &
+                                Dart</strong>.
+                        </p>
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <span class="highlight-number">03+</span>
+                                <span class="highlight-label">Anos de Estudos em ADS</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-number">08+</span>
+                                <span class="highlight-label">Projetos no GitHub</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-number">01</span>
+                                <span class="highlight-label">Projeto de Extensão Real</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-details-card">
+                        <div class="details-card-header">
+                            <i class="fa-solid fa-address-card"></i> Detalhes Pessoais
+                        </div>
+                        <ul class="details-list">
+                            <li>
+                                <span class="detail-title"><i class="fa-solid fa-user-graduate"></i> Instituição:</span>
+                                <span class="detail-value">IFPE Campus Garanhuns</span>
+                            </li>
+                            <li>
+                                <span class="detail-title"><i class="fa-solid fa-book"></i> Curso:</span>
+                                <span class="detail-value">Análise e Des. de Sistemas</span>
+                            </li>
+                            <li>
+                                <span class="detail-title"><i class="fa-solid fa-location-dot"></i> Localização:</span>
+                                <span class="detail-value">Garanhuns, Pernambuco, Brasil</span>
+                            </li>
+                            <li>
+                                <span class="detail-title"><i class="fa-solid fa-globe"></i> Idiomas:</span>
+                                <span class="detail-value">Português (Nativo)</span>
+                            </li>
+                            <li>
+                                <span class="detail-title"><i class="fa-solid fa-heart"></i> Foco Atual:</span>
+                                <span class="detail-value">Gestão de Projetos, IA & Flutter</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academic & Extension (Arretadas Highlight) -->
+        <section class="arretadas-section scroll-reveal" id="arretadas">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle">Impacto Social & Pesquisa</span>
+                    <h2 class="section-title">Pesquisa & Extensão</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="arretadas-card-wrapper">
+                    <div class="arretadas-content">
+                        <div class="project-tag">Projeto de Extensão Destaque</div>
+                        <h3>Projeto Arretadas</h3>
+                        <p class="project-subtitle">Sistema Tecnológico de Combate à Violência Contra a Mulher</p>
+
+                        <p class="project-description">
+                            Durante minha jornada no IFPE, atuei ativamente como <strong>extensionista</strong> no
+                            projeto de desenvolvimento e implantação da plataforma <strong>Arretadas</strong>. Esta
+                            iniciativa colaborativa entre o IFPE e o IFPB tem como objetivo principal apoiar e fornecer
+                            ferramentas tecnológicas para a prevenção da violência doméstica e de gênero nas regiões do
+                            Agreste de Pernambuco e Cariri da Paraíba.
+                        </p>
+
+                        <div class="project-bullets">
+                            <div class="bullet-item">
+                                <div class="bullet-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                                <div class="bullet-text">
+                                    <strong>Botão de Pânico & Alertas:</strong> Integração de aplicativos móveis para
+                                    envio ágil de pedidos de socorro por mulheres em situação de risco iminente.
+                                </div>
+                            </div>
+                            <div class="bullet-item">
+                                <div class="bullet-icon"><i class="fa-solid fa-chart-line"></i></div>
+                                <div class="bullet-text">
+                                    <strong>Dashboard para Autoridades:</strong> Painel administrativo web focado no
+                                    mapeamento georreferenciado e geração de relatórios gráficos de denúncias para
+                                    tomada de decisões e políticas públicas.
+                                </div>
+                            </div>
+                            <div class="bullet-item">
+                                <div class="bullet-icon"><i class="fa-solid fa-server"></i></div>
+                                <div class="bullet-text">
+                                    <strong>Desenvolvimento Backend:</strong> Responsável pelo código do servidor
+                                    através do repositório <code>ServidorGeradorArretadas</code> em Java, garantindo
+                                    segurança e desempenho.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-info-pills">
+                            <span class="pill-badge"><i class="fa-solid fa-calendar-days"></i> 2021 - 2022</span>
+                            <span class="pill-badge"><i class="fa-solid fa-users"></i> Parceria IFPE & IFPB</span>
+                            <span class="pill-badge"><i class="fa-solid fa-building-shield"></i> Sec. da Mulher
+                                Garanhuns</span>
+                        </div>
+                    </div>
+
+                    <div class="arretadas-visual">
+                        <div class="visual-mockup">
+                            <div class="mockup-header">
+                                <span class="dot-red"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-green"></span>
+                                <span class="mockup-title">servidor-arretadas.java</span>
+                            </div>
+                            <div class="mockup-code">
+                                <pre><code><span class="code-comment">// Configuração do Servidor do Projeto Arretadas</span>
+<span class="code-keyword">package</span> br.edu.ifpe.arretadas.server;
+
+<span class="code-annotation">@RestController</span>
+<span class="code-annotation">@RequestMapping</span>(<span class="code-string">"/api/v1/alertas"</span>)
+<span class="code-keyword">public class</span> <span class="code-class">AlertaController</span> {
+    
+    <span class="code-annotation">@Autowired</span>
+    <span class="code-keyword">private</span> <span class="code-class">AlertaService</span> service;
+    
+    <span class="code-annotation">@PostMapping</span>(<span class="code-string">"/enviar"</span>)
+    <span class="code-keyword">public</span> <span class="code-class">ResponseEntity</span> emitirAlerta(
+        <span class="code-annotation">@RequestBody</span> <span class="code-class">LocationDTO</span> localizacao
+    ) {
+        <span class="code-class">Alerta</span> alerta = service.processarEmergencia(localizacao);
+        <span class="code-class">System</span>.out.println(<span class="code-string">"ALERTA RECEBIDO: "</span> + alerta.getId());
+        <span class="code-keyword">return</span> <span class="code-class">ResponseEntity</span>.ok(alerta);
+    }
+}</code></pre>
+                            </div>
+                        </div>
+                        <div class="academic-award-card">
+                            <div class="award-icon"><i class="fa-solid fa-award"></i></div>
+                            <div>
+                                <h4>X Mostra de Extensão do IFPE</h4>
+                                <p>Participação ativa e apresentação em 2022 dos relatórios do projeto "Arretadas" em
+                                    Garanhuns.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section scroll-reveal" id="skills">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle">Minha Caixa de Ferramentas</span>
+                    <h2 class="section-title">Habilidades Técnicas</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Backend -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Backend & Lógica</h3>
+                        </div>
+                        <div class="skill-items-list">
+                            <div class="skill-item-bar">
+                                <div class="skill-info">
+                                    <span>Java (OOP)</span>
+                                    <span>Avançado</span>
+                                </div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item-bar">
+                                <div class="skill-info">
+                                    <span>PHP</span>
+                                    <span>Intermediário</span>
+                                </div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item-bar">
+                                <div class="skill-info">
+                                    <span>Lógica de Programação</span>
+                                    <span>Avançado</span>
+                                </div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile & Frontend -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-mobile-screen"></i>
+                            <h3>Mobile & Web</h3>
+                        </div>
+                        <div class="skill-items-list">
+                            <div class="skill-item-bar">
+                                <div class="skill-info">
+                                    <span>Flutter & Dart</span>
+                                    <span>Intermediário</span>
+                                </div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item-bar">
+                                <div class="skill-info">
+                                    <span>HTML5 & CSS3</span>
+                                    <span>Intermediário</span>
+                                </div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item-bar">
+                                <div class="skill-info">
+                                    <span>JavaScript</span>
+                                    <span>Básico-Intermediário</span>
+                                </div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 60%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Database & Tools -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-database"></i>
+                            <h3>Dados & Ferramentas</h3>
+                        </div>
+                        <div class="skill-items-list">
+                            <div class="skill-item-bar">
+                                <div class="skill-info">
+                                    <span>Modelagem de Bancos (MER/DER)</span>
+                                    <span>Avançado</span>
+                                </div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item-bar">
+                                <div class="skill-info">
+                                    <span>SQL & PostgreSQL</span>
+                                    <span>Intermediário-Avançado</span>
+                                </div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item-bar">
+                                <div class="skill-info">
+                                    <span>Git & GitHub</span>
+                                    <span>Avançado</span>
+                                </div>
+                                <div class="bar-container">
+                                    <div class="bar-fill" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section scroll-reveal" id="projects">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle">Meu Portfólio de Código</span>
+                    <h2 class="section-title">Projetos em Destaque</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <!-- Filtro de Projetos -->
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="java">Java</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile / Dart</button>
+                    <button class="filter-btn" data-filter="web">Web / PHP / BD</button>
+                </div>
+
+                <!-- Grid de Projetos -->
+                <div class="projects-grid" id="projects-grid-container">
+
+                    <!-- ServidorGeradorArretadas -->
+                    <div class="project-card" data-category="java" id="proj-arretadas">
+                        <div class="project-card-image">
+                            <div class="project-overlay-icon"><i class="fa-solid fa-server"></i></div>
+                            <span class="project-lang-badge java">Java</span>
+                        </div>
+                        <div class="project-card-content">
+                            <h3>ServidorGeradorArretadas</h3>
+                            <p>Servidor e gerador de dados para o ecossistema do Projeto Arretadas, focado no combate à
+                                violência de gênero.</p>
+                            <div class="project-tech-tags">
+                                <span>Java</span>
+                                <span>Spring API</span>
+                                <span>JSON</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/PettersonDouglas/ServidorGeradorArretadas" target="_blank"
+                                    rel="noopener noreferrer" class="proj-link"><i class="fa-brands fa-github"></i>
+                                    Código</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mini_Projeto_Flutter -->
+                    <div class="project-card" data-category="mobile" id="proj-flutter">
+                        <div class="project-card-image">
+                            <div class="project-overlay-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                            <span class="project-lang-badge dart">Dart</span>
+                        </div>
+                        <div class="project-card-content">
+                            <h3>Mini_Projeto_Flutter</h3>
+                            <p>Desenvolvimento prático e experimental de aplicativo mobile interativo para dispositivos
+                                Android e iOS utilizando Flutter.</p>
+                            <div class="project-tech-tags">
+                                <span>Flutter</span>
+                                <span>Dart</span>
+                                <span>Mobile UI</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/PettersonDouglas/Mini_Projeto_Flutter" target="_blank"
+                                    rel="noopener noreferrer" class="proj-link"><i class="fa-brands fa-github"></i>
+                                    Código</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- projeto-ads -->
+                    <div class="project-card" data-category="java" id="proj-ads">
+                        <div class="project-card-image">
+                            <div class="project-overlay-icon"><i class="fa-solid fa-code"></i></div>
+                            <span class="project-lang-badge java">Java</span>
+                        </div>
+                        <div class="project-card-content">
+                            <h3>projeto-ads</h3>
+                            <p>Projeto final prático integrando lógica de programação e paradigma orientado a objetos
+                                (OOP) na disciplina de ADS do IFPE.</p>
+                            <div class="project-tech-tags">
+                                <span>Java</span>
+                                <span>OOP</span>
+                                <span>IFPE Garanhuns</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/PettersonDouglas/projeto-ads" target="_blank"
+                                    rel="noopener noreferrer" class="proj-link"><i class="fa-brands fa-github"></i>
+                                    Código</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PetShop -->
+                    <div class="project-card" data-category="web" id="proj-petshop">
+                        <div class="project-card-image">
+                            <div class="project-overlay-icon"><i class="fa-solid fa-paw"></i></div>
+                            <span class="project-lang-badge php">PHP</span>
+                        </div>
+                        <div class="project-card-content">
+                            <h3>PetShop</h3>
+                            <p>Aplicação web para controle e agendamento de atendimentos de um petshop, com área
+                                administrativa e banco de dados.</p>
+                            <div class="project-tech-tags">
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>HTML/CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/PettersonDouglas/PetShop" target="_blank"
+                                    rel="noopener noreferrer" class="proj-link"><i class="fa-brands fa-github"></i>
+                                    Código</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- banco-de-dados -->
+                    <div class="project-card" data-category="web" id="proj-bd">
+                        <div class="project-card-image">
+                            <div class="project-overlay-icon"><i class="fa-solid fa-database"></i></div>
+                            <span class="project-lang-badge db">SQL</span>
+                        </div>
+                        <div class="project-card-content">
+                            <h3>banco-de-dados</h3>
+                            <p>Repositório focado no projeto conceitual, lógico e físico. Modelagem conceitual MER,
+                                minimundos e esquemas relacionais.</p>
+                            <div class="project-tech-tags">
+                                <span>Modelagem MER</span>
+                                <span>DER</span>
+                                <span>SQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/PettersonDouglas/banco-de-dados" target="_blank"
+                                    rel="noopener noreferrer" class="proj-link"><i class="fa-brands fa-github"></i>
+                                    Código</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- BD2 -->
+                    <div class="project-card" data-category="java" id="proj-bd2">
+                        <div class="project-card-image">
+                            <div class="project-overlay-icon"><i class="fa-solid fa-database"></i></div>
+                            <span class="project-lang-badge java">Java</span>
+                        </div>
+                        <div class="project-card-content">
+                            <h3>BD2 (Banco de Dados II)</h3>
+                            <p>Projetos práticos, triggers, stored procedures, índices e integrações de banco de dados
+                                para a disciplina avançada de BD2.</p>
+                            <div class="project-tech-tags">
+                                <span>PostgreSQL</span>
+                                <span>Java JDBC</span>
+                                <span>SQL Completo</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/PettersonDouglas/BD2" target="_blank"
+                                    rel="noopener noreferrer" class="proj-link"><i class="fa-brands fa-github"></i>
+                                    Código</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="timeline-section scroll-reveal" id="timeline">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle">Evolução & Histórico</span>
+                    <h2 class="section-title">Minha Trajetória</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="timeline-wrapper">
+                    <!-- Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-ghost"></i></div>
+                        <div class="timeline-date">2026</div>
+                        <div class="timeline-content">
+                            <h3>Desenvolvimento de Jogos com Godot Engine</h3>
+                            <h4>UDEMY</h4>
+                            <p>
+                                Curso prático focado na criação de jogos 2D e 3D utilizando a Godot Engine e a linguagem
+                                de script GDScript, cobrindo tópicos como física, áudio, HUD e inteligência artificial
+                                de inimigos.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="timeline-date">2026</div>
+                        <div class="timeline-content">
+                            <h3>Curso de Vibe Coding</h3>
+                            <h4>ALURA</h4>
+                            <p>
+                                Curso complementar focado em produtividade no desenvolvimento de software, utilização
+                                avançada de IA generativa e práticas modernas de codificação.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-gamepad"></i></div>
+                        <div class="timeline-date">2024</div>
+                        <div class="timeline-content">
+                            <h3>Curso de Game Design</h3>
+                            <h4>ALURA</h4>
+                            <p>
+                                Fundamentos de design de jogos eletrônicos, conceituação de mecânicas de gameplay,
+                                narrativa interativa e experiência do usuário (UX) em entretenimento digital.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-award"></i></div>
+                        <div class="timeline-date">2022</div>
+                        <div class="timeline-content">
+                            <h3>X Mostra de Extensão do IFPE</h3>
+                            <h4>Apresentador e Expositor</h4>
+                            <p>
+                                Divulgação e apresentação pública do funcionamento prático do Aplicativo Arretadas e
+                                seus impactos sociais locais para a comunidade estudantil e convidados do IFPE Campus
+                                Garanhuns.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-handshake-angle"></i></div>
+                        <div class="timeline-date">2021 - 2022</div>
+                        <div class="timeline-content">
+                            <h3>Extensionista no Projeto "Arretadas"</h3>
+                            <h4>IFPE Garanhuns / IFPB</h4>
+                            <p>
+                                Atuação no projeto de extensão interinstitucional focado em segurança e combate à
+                                violência doméstica de gênero. Responsável pelo desenvolvimento de serviços no servidor
+                                de backend e modelagem de envio de dados críticos.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="timeline-date">2020 - Presente</div>
+                        <div class="timeline-content">
+                            <h3>Tecnologia em Análise e Desenvolvimento de Sistemas (ADS)</h3>
+                            <h4>IFPE - Campus Garanhuns</h4>
+                            <p>
+                                Ingresso na graduação tecnológica. Desenvolvimento de sólida base em Algoritmos, Lógica,
+                                Estrutura de Dados, Programação Orientada a Objetos (Java), Modelagem de Software (UML),
+                                Engenharia de Software e Banco de Dados.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-language"></i></div>
+                        <div class="timeline-date">2020</div>
+                        <div class="timeline-content">
+                            <h3>Conversação em Inglês</h3>
+                            <h4>IFPE - Campus Garanhuns</h4>
+                            <p>
+                                Curso complementar focado em conversação e prática oral, com desenvolvimento de
+                                vocabulário acadêmico e técnico na língua inglesa.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 7 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-diagram-project"></i></div>
+                        <div class="timeline-date">2020</div>
+                        <div class="timeline-content">
+                            <h3>Gerenciamento de Projetos</h3>
+                            <h4>IFPE</h4>
+                            <p>
+                                Introdução a metodologias de gestão de projetos, estruturação de escopo, gerenciamento
+                                de riscos e cronogramas.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section scroll-reveal" id="contact">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle">Fale Comigo</span>
+                    <h2 class="section-title">Contato</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <h3>Vamos conversar!</h3>
+                        <p>
+                            Seja para oportunidades profissionais, colaboração em projetos de software ou pesquisa
+                            acadêmica, fique à vontade para me enviar uma mensagem.
+                        </p>
+
+                        <div class="contact-card-info">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email de contato</h4>
+                                <p><a href="mailto:pettersondouglas98@gmail.com">pettersondouglas98@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card-info">
+                            <div class="info-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div>
+                                <h4>Currículo Lattes</h4>
+                                <p><a href="http://lattes.cnpq.br/7525967971978888" target="_blank"
+                                        rel="noopener noreferrer">http://lattes.cnpq.br/7525967971978888</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card-info">
+                            <div class="info-icon"><i class="fa-brands fa-github"></i></div>
+                            <div>
+                                <h4>GitHub Profile</h4>
+                                <p><a href="https://github.com/PettersonDouglas" target="_blank"
+                                        rel="noopener noreferrer">github.com/PettersonDouglas</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form id="portfolio-contact-form">
+                            <div class="form-group-row">
+                                <div class="form-control-wrap">
+                                    <label for="name">Seu Nome *</label>
+                                    <input type="text" id="name" required placeholder="Digite seu nome">
+                                </div>
+                                <div class="form-control-wrap">
+                                    <label for="email">Seu E-mail *</label>
+                                    <input type="email" id="email" required placeholder="email@exemplo.com">
+                                </div>
+                            </div>
+                            <div class="form-control-wrap">
+                                <label for="subject">Assunto *</label>
+                                <input type="text" id="subject" required placeholder="Ex: Parceria de Projeto">
+                            </div>
+                            <div class="form-control-wrap">
+                                <label for="message">Mensagem *</label>
+                                <textarea id="message" rows="5" required
+                                    placeholder="Digite sua mensagem aqui..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit-form" id="btn-submit-form">
+                                Enviar Mensagem <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-area">
+        <div class="footer-container">
+            <div class="footer-top">
+                <a href="#home" class="logo">
+                    <span class="logo-accent">&lt;</span>Petterson<span class="logo-accent">.D /&gt;</span>
+                </a>
+                <div class="footer-nav">
+                    <a href="#home">Início</a>
+                    <a href="#about">Sobre</a>
+                    <a href="#arretadas">Extensão</a>
+                    <a href="#skills">Habilidades</a>
+                    <a href="#projects">Projetos</a>
+                </div>
+            </div>
+            <div class="footer-line-separator"></div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Petterson Douglas Ataíde Silva. Todos os direitos reservados.</p>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Popup / Alert Feedback de Envio -->
+    <div class="contact-modal" id="contact-success-modal">
+        <div class="modal-content">
+            <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h3>Mensagem Enviada!</h3>
+            <p>Obrigado pelo contato, Petterson Douglas responderá em breve.</p>
+            <button class="btn btn-primary" id="btn-close-modal">Fechar</button>
+        </div>
+    </div>
+
+    <!-- Custom Logic Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
